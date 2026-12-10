@@ -6880,6 +6880,36 @@ entries:
         - name: Support
           url: https://github.com/giantswarm/cluster-eks/issues
       io.giantswarm.application.app-type: cluster
+      io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-test-catalog/cluster-eks-4.3.1-r5d740461t20261210090429hbc77c90.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/cluster-eks/refs/tags/v4.3.1-r5d740461t20261210090429hbc77c90/README.md
+      io.giantswarm.application.restrictions.compatible-providers: aws,capa
+      io.giantswarm.application.team: phoenix
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/cluster-eks/refs/tags/v4.3.1-r5d740461t20261210090429hbc77c90/helm/cluster-eks/values.schema.json
+    apiVersion: v2
+    appVersion: 4.3.1-r5d740461t20261210090429hbc77c90
+    created: "2026-12-10T09:06:53.585369913Z"
+    dependencies:
+    - name: cluster
+      repository: oci://gsoci.azurecr.io/charts/giantswarm
+      version: 9.6.0
+    description: A helm chart for creating Cluster API EKS clusters with the AWS infrastructure
+      provider (CAPA).
+    digest: f75acce87e9994f5ca1319b27b175029a8ab872ed84102ecc5a72c556191d003
+    home: https://github.com/giantswarm/cluster-eks
+    icon: https://s.giantswarm.io/app-icons/aws/2/dark.svg
+    name: cluster-eks
+    sources:
+    - https://github.com/giantswarm/cluster-eks
+    type: application
+    urls:
+    - https://giantswarm.github.io/cluster-test-catalog/cluster-eks-4.3.1-r5d740461t20261210090429hbc77c90.tgz
+    version: 4.3.1-r5d740461t20261210090429hbc77c90
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/cluster-eks/issues
+      io.giantswarm.application.app-type: cluster
       io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-test-catalog/cluster-eks-4.2.2-rf8002d07t20261124140442h0c45a9f.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/cluster-eks/refs/tags/v4.2.2-rf8002d07t20261124140442h0c45a9f/README.md
       io.giantswarm.application.restrictions.compatible-providers: aws,capa
@@ -9486,4 +9516,4 @@ entries:
     urls:
     - https://giantswarm.github.io/cluster-test-catalog/network-policies-0.6.1-r0e36cacft20261202171305hac388b9.tgz
     version: 0.6.1-r0e36cacft20261202171305hac388b9
-generated: "2026-12-10T09:06:00.486958522Z"
+generated: "2026-12-10T09:06:53.575413386Z"
