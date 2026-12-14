@@ -5812,6 +5812,41 @@ entries:
         - name: Support
           url: https://github.com/giantswarm/cluster-azure/issues
       io.giantswarm.application.app-type: cluster
+      io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-test-catalog/cluster-azure-10.7.2-r5aa25357t20261214184539hcae1d94.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/cluster-azure/refs/tags/v10.7.2-r5aa25357t20261214184539hcae1d94/README.md
+      io.giantswarm.application.restrictions.compatible-providers: azure
+      io.giantswarm.application.team: phoenix
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/cluster-azure/refs/tags/v10.7.2-r5aa25357t20261214184539hcae1d94/helm/cluster-azure/values.schema.json
+    apiVersion: v2
+    appVersion: 10.7.2-r5aa25357t20261214184539hcae1d94
+    created: "2026-12-14T18:46:28.325679493Z"
+    dependencies:
+    - name: cluster
+      repository: oci://gsoci.azurecr.io/charts/giantswarm
+      version: 9.6.0
+    description: A helm chart for creating Cluster API clusters with the Azure provider
+      (CAPZ).
+    digest: 4266c92b80c13bdfa1a89437e373f3281c60f17a51f3baceb44706f04594d039
+    home: https://github.com/giantswarm/cluster-azure
+    icon: https://s.giantswarm.io/app-icons/azure/1/light.svg
+    keywords:
+    - capz
+    - azure
+    maintainers:
+    - email: team-phoenix@giantswarm.io
+      name: Team Phoenix
+    name: cluster-azure
+    sources:
+    - https://github.com/giantswarm/cluster-azure
+    urls:
+    - https://giantswarm.github.io/cluster-test-catalog/cluster-azure-10.7.2-r5aa25357t20261214184539hcae1d94.tgz
+    version: 10.7.2-r5aa25357t20261214184539hcae1d94
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/cluster-azure/issues
+      io.giantswarm.application.app-type: cluster
       io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-test-catalog/cluster-azure-10.7.1-re5e2fa42t20261130164825hba80530.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/cluster-azure/refs/tags/v10.7.1-re5e2fa42t20261130164825hba80530/README.md
       io.giantswarm.application.restrictions.compatible-providers: azure
@@ -10569,4 +10604,4 @@ entries:
     urls:
     - https://giantswarm.github.io/cluster-test-catalog/network-policies-0.6.1-r0e36cacft20261202171305hac388b9.tgz
     version: 0.6.1-r0e36cacft20261202171305hac388b9
-generated: "2026-12-13T01:08:13.21345035Z"
+generated: "2026-12-14T18:46:28.310764774Z"
