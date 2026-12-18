@@ -8348,6 +8348,41 @@ entries:
     urls:
     - https://giantswarm.github.io/cluster-test-catalog/cluster-aws-10.6.1-rf90fe889t20261217165839hfd69bd7.tgz
     version: 10.6.1-rf90fe889t20261217165839hfd69bd7
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/cluster-aws/issues
+      io.giantswarm.application.app-type: cluster
+      io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-test-catalog/cluster-aws-10.6.1-r79010dbet20261218085405he16806b.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/cluster-aws/refs/tags/v10.6.1-r79010dbet20261218085405he16806b/README.md
+      io.giantswarm.application.restrictions.compatible-providers: aws
+      io.giantswarm.application.team: phoenix
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/cluster-aws/refs/tags/v10.6.1-r79010dbet20261218085405he16806b/helm/cluster-aws/values.schema.json
+    apiVersion: v2
+    appVersion: 10.6.1-r79010dbet20261218085405he16806b
+    created: "2026-12-18T08:54:52.484065003Z"
+    dependencies:
+    - name: cluster
+      repository: https://giantswarm.github.io/cluster-catalog
+      version: 8.5.0
+    description: A helm chart for creating Cluster API clusters with the AWS provider
+      (CAPA).
+    digest: cc02949d3e6c432314ef251220194ebbdf50f9152b39b03925ec4d337170a98d
+    home: https://github.com/giantswarm/cluster-aws
+    icon: https://s.giantswarm.io/app-icons/aws/2/dark.svg
+    keywords:
+    - capa
+    - aws
+    maintainers:
+    - email: team-phoenix@giantswarm.io
+      name: Team Phoenix
+    name: cluster-aws
+    sources:
+    - https://github.com/giantswarm/cluster-aws
+    urls:
+    - https://giantswarm.github.io/cluster-test-catalog/cluster-aws-10.6.1-r79010dbet20261218085405he16806b.tgz
+    version: 10.6.1-r79010dbet20261218085405he16806b
   cluster-azure:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -14582,4 +14617,4 @@ entries:
     urls:
     - https://giantswarm.github.io/cluster-test-catalog/network-policies-0.6.1-r0e36cacft20261202171305hac388b9.tgz
     version: 0.6.1-r0e36cacft20261202171305hac388b9
-generated: "2026-12-18T08:10:44.154958629Z"
+generated: "2026-12-18T08:54:52.472471076Z"
