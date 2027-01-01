@@ -2159,6 +2159,41 @@ entries:
         - name: Support
           url: https://github.com/giantswarm/cluster-aws/issues
       io.giantswarm.application.app-type: cluster
+      io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-test-catalog/cluster-aws-11.6.2-rabbf2122t20270101075305h4d637cb.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/cluster-aws/refs/tags/v11.6.2-rabbf2122t20270101075305h4d637cb/README.md
+      io.giantswarm.application.restrictions.compatible-providers: aws
+      io.giantswarm.application.team: phoenix
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/cluster-aws/refs/tags/v11.6.2-rabbf2122t20270101075305h4d637cb/helm/cluster-aws/values.schema.json
+    apiVersion: v2
+    appVersion: 11.6.2-rabbf2122t20270101075305h4d637cb
+    created: "2027-01-01T07:53:50.794887593Z"
+    dependencies:
+    - name: cluster
+      repository: oci://gsoci.azurecr.io/charts/giantswarm
+      version: 9.7.0
+    description: A helm chart for creating Cluster API clusters with the AWS provider
+      (CAPA).
+    digest: 0ec456e22c07825449720fe0a50d70291668eb4a96d6db0d67f0481ba039ca1a
+    home: https://github.com/giantswarm/cluster-aws
+    icon: https://s.giantswarm.io/app-icons/aws/2/dark.svg
+    keywords:
+    - capa
+    - aws
+    maintainers:
+    - email: team-phoenix@giantswarm.io
+      name: Team Phoenix
+    name: cluster-aws
+    sources:
+    - https://github.com/giantswarm/cluster-aws
+    urls:
+    - https://giantswarm.github.io/cluster-test-catalog/cluster-aws-11.6.2-rabbf2122t20270101075305h4d637cb.tgz
+    version: 11.6.2-rabbf2122t20270101075305h4d637cb
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/cluster-aws/issues
+      io.giantswarm.application.app-type: cluster
       io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-test-catalog/cluster-aws-11.6.2-rabbf2122t20261230233231hc04dcfe.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/cluster-aws/refs/tags/v11.6.2-rabbf2122t20261230233231hc04dcfe/README.md
       io.giantswarm.application.restrictions.compatible-providers: aws
@@ -4716,4 +4751,4 @@ entries:
     urls:
     - https://giantswarm.github.io/cluster-test-catalog/network-policies-0.6.2-r3f5eeabct20261219072742h68f1e82.tgz
     version: 0.6.2-r3f5eeabct20261219072742h68f1e82
-generated: "2027-01-01T07:33:56.961677573Z"
+generated: "2027-01-01T07:53:50.782011785Z"
