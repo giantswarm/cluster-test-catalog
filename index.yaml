@@ -3281,6 +3281,41 @@ entries:
         - name: Support
           url: https://github.com/giantswarm/cluster-cloud-director/issues
       io.giantswarm.application.app-type: cluster
+      io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-test-catalog/cluster-cloud-director-9.6.1-rbf28cd64t20270101060051h4fd5040.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/cluster-cloud-director/refs/tags/v9.6.1-rbf28cd64t20270101060051h4fd5040/README.md
+      io.giantswarm.application.restrictions.compatible-providers: cloud-director
+      io.giantswarm.application.team: rocket
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/cluster-cloud-director/refs/tags/v9.6.1-rbf28cd64t20270101060051h4fd5040/helm/cluster-cloud-director/values.schema.json
+    apiVersion: v2
+    appVersion: 9.6.1-rbf28cd64t20270101060051h4fd5040
+    created: "2027-01-01T06:01:14.206690624Z"
+    dependencies:
+    - name: cluster
+      repository: oci://gsoci.azurecr.io/charts/giantswarm
+      version: 9.6.0
+    description: A helm chart for creating Cluster API clusters with the VMware Cloud
+      Director (VCD) infrastructure provider (CAPVCD).
+    digest: 5d32d97a4ad1412ddce0739182cd726273bd60f886d9bc96d62fef3fdb4c2178
+    home: https://github.com/giantswarm/cluster-cloud-director
+    icon: https://s.giantswarm.io/app-icons/vmware-cloud-director/1/icon_light.png
+    keywords:
+    - capvcd
+    - cloud-director
+    maintainers:
+    - email: team-rocket@giantswarm.io
+      name: Team Rocket
+    name: cluster-cloud-director
+    sources:
+    - https://github.com/giantswarm/cluster-cloud-director
+    urls:
+    - https://giantswarm.github.io/cluster-test-catalog/cluster-cloud-director-9.6.1-rbf28cd64t20270101060051h4fd5040.tgz
+    version: 9.6.1-rbf28cd64t20270101060051h4fd5040
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/cluster-cloud-director/issues
+      io.giantswarm.application.app-type: cluster
       io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-test-catalog/cluster-cloud-director-9.6.1-rbf28cd64t20261219222721h2920ece.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/cluster-cloud-director/refs/tags/v9.6.1-rbf28cd64t20261219222721h2920ece/README.md
       io.giantswarm.application.restrictions.compatible-providers: cloud-director
@@ -4581,4 +4616,4 @@ entries:
     urls:
     - https://giantswarm.github.io/cluster-test-catalog/network-policies-0.6.2-r3f5eeabct20261219072742h68f1e82.tgz
     version: 0.6.2-r3f5eeabct20261219072742h68f1e82
-generated: "2027-01-01T03:35:02.668859488Z"
+generated: "2027-01-01T06:01:14.197152804Z"
