@@ -1772,6 +1772,37 @@ entries:
       io.giantswarm.application.app-type: cluster
       io.giantswarm.application.audience: all
       io.giantswarm.application.managed: "false"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-test-catalog/cluster-aks-1.1.1-r5aa25357t20270102095857hd98dd18.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/cluster-aks/refs/tags/v1.1.1-r5aa25357t20270102095857hd98dd18/README.md
+      io.giantswarm.application.team: phoenix
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/cluster-aks/refs/tags/v1.1.1-r5aa25357t20270102095857hd98dd18/helm/cluster-aks/values.schema.json
+    apiVersion: v2
+    appVersion: 1.1.1-r5aa25357t20270102095857hd98dd18
+    created: "2027-01-02T09:59:14.656577825Z"
+    dependencies:
+    - name: cluster
+      repository: oci://gsoci.azurecr.io/charts/giantswarm
+      version: 9.7.0
+    description: A Helm chart for creating Cluster API clusters with the Azure infrastructure
+      provider (CAPZ) in AKS mode.
+    digest: 83f16b6ffc5fdc82be67898a4789eecc0eb46ac2292dcb00d00c7e9f4bf308bc
+    home: https://github.com/giantswarm/cluster-aks
+    icon: https://s.giantswarm.io/app-icons/azure/1/light.svg
+    name: cluster-aks
+    sources:
+    - https://github.com/giantswarm/cluster-aks
+    type: application
+    urls:
+    - https://giantswarm.github.io/cluster-test-catalog/cluster-aks-1.1.1-r5aa25357t20270102095857hd98dd18.tgz
+    version: 1.1.1-r5aa25357t20270102095857hd98dd18
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/cluster-aks/issues
+      io.giantswarm.application.app-type: cluster
+      io.giantswarm.application.audience: all
+      io.giantswarm.application.managed: "false"
       io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-test-catalog/cluster-aks-1.1.1-r5aa25357t20270101013230hc7a8c79.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/cluster-aks/refs/tags/v1.1.1-r5aa25357t20270101013230hc7a8c79/README.md
       io.giantswarm.application.team: phoenix
@@ -5093,4 +5124,4 @@ entries:
     urls:
     - https://giantswarm.github.io/cluster-test-catalog/network-policies-0.6.2-r3f5eeabct20261219072742h68f1e82.tgz
     version: 0.6.2-r3f5eeabct20261219072742h68f1e82
-generated: "2027-01-02T09:31:28.079324721Z"
+generated: "2027-01-02T09:59:14.646960613Z"
