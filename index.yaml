@@ -4478,6 +4478,41 @@ entries:
         - name: Support
           url: https://github.com/giantswarm/cluster-vsphere/issues
       io.giantswarm.application.app-type: cluster
+      io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-test-catalog/cluster-vsphere-11.6.1-r5aa25357t20270102091314h2456123.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/cluster-vsphere/refs/tags/v11.6.1-r5aa25357t20270102091314h2456123/README.md
+      io.giantswarm.application.restrictions.compatible-providers: vsphere
+      io.giantswarm.application.team: rocket
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/cluster-vsphere/refs/tags/v11.6.1-r5aa25357t20270102091314h2456123/helm/cluster-vsphere/values.schema.json
+    apiVersion: v2
+    appVersion: 11.6.1-r5aa25357t20270102091314h2456123
+    created: "2027-01-02T09:13:45.795786594Z"
+    dependencies:
+    - name: cluster
+      repository: oci://gsoci.azurecr.io/charts/giantswarm
+      version: 9.6.0
+    description: A helm chart for creating Cluster API clusters with the vSphere provider
+      (CAPV).
+    digest: 57f1d785e0c88f52d6c744f2f106533fcea24804a08ecf2f58eec124365d4173
+    home: https://github.com/giantswarm/cluster-vsphere
+    icon: https://s.giantswarm.io/app-icons/vsphere/2/icon-light.png
+    keywords:
+    - capv
+    - vsphere
+    maintainers:
+    - email: team-rocket@giantswarm.io
+      name: Team Rocket
+    name: cluster-vsphere
+    sources:
+    - https://github.com/giantswarm/cluster-vsphere
+    urls:
+    - https://giantswarm.github.io/cluster-test-catalog/cluster-vsphere-11.6.1-r5aa25357t20270102091314h2456123.tgz
+    version: 11.6.1-r5aa25357t20270102091314h2456123
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/cluster-vsphere/issues
+      io.giantswarm.application.app-type: cluster
       io.giantswarm.application.metadata: https://giantswarm.github.io/cluster-test-catalog/cluster-vsphere-11.6.1-r5aa25357t20270101010626h4cde21d.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/cluster-vsphere/refs/tags/v11.6.1-r5aa25357t20270101010626h4cde21d/README.md
       io.giantswarm.application.restrictions.compatible-providers: vsphere
@@ -5038,4 +5073,4 @@ entries:
     urls:
     - https://giantswarm.github.io/cluster-test-catalog/network-policies-0.6.2-r3f5eeabct20261219072742h68f1e82.tgz
     version: 0.6.2-r3f5eeabct20261219072742h68f1e82
-generated: "2027-01-02T09:12:54.367391602Z"
+generated: "2027-01-02T09:13:45.783461285Z"
